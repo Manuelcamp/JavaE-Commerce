@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="true"/>
+		<list key="findhistory">
+			<item value="OderItem"/>
+			<item value="User"/>
+			<item value="Category"/>
+		</list>
+		<list key="replacehistory">
+			<item value="OrderItem"/>
+			<item value="OderItem"/>
+			<item value="Product"/>
+			<item value="Category"/>
+			<item value="Order"/>
+		</list>
+	</section>
+</section>
