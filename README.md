@@ -124,7 +124,7 @@ São criados:
 
 ```bash
 # Clone o repositório
-git clone https://github.com/Manuelcamp/JavaE-Commerce
+git clone https://github.com/Manuelcamp/JavaE-Commerce.git
 
 # Acesse a pasta do projeto
 cd nome-do-projeto
